@@ -1,0 +1,13 @@
+{
+  "mode": "3d", "width": 1280, "height": 720, "fps": 24, "duration": 7, "seed": 12, "background": "#0d1b4c",
+  "post": {"grain": 0, "halftone": 0, "boil": 0, "vignette": 0.2},
+  "camera": [{"t":0,"yaw":-28,"pitch":13,"dist":19,"ty":1.8},{"t":7,"yaw":28,"pitch":9,"dist":16,"ty":1.8}],
+  "layers": [
+    {"type":"sky","start":0,"duration":2},
+    {"type":"model","shape":"ground","args":[46,46,0.7],"position":[0,-1.4,0],"count":20000,"stroke":[0.8,0.22],"under":"#8a5a14","flow":[0.3,1,0.2],"colors":["#c98a16","#e8b32c","#f2cf55","#7d8a24","#b85c1c"],"start":0.5,"duration":2.2},
+    {"type":"model","shape":"cone","args":[0.9,6,40,30],"position":[-4.2,1.6,1],"count":3200,"stroke":[0.65,0.13],"flow":[1,0.15,0],"colors":["#0f2a1c","#1e4a2a","#33602c","#14201a"],"start":1.6,"duration":1.8},
+    {"type":"model","shape":"cone","args":[0.6,4,32,20],"position":[-6.6,0.9,0],"count":1600,"stroke":[0.55,0.11],"flow":[1,0.15,0],"colors":["#0f2a1c","#1e4a2a","#33602c"],"start":1.9,"duration":1.6},
+    {"type":"model","shape":"torusknot","position":[1.5,2.2,0],"count":6500,"stroke":[0.42,0.11],"colors":["#e54825","#f59a1f","#b3201b","#f6d9a0"],"spin":30,"start":2.2,"duration":2},
+    {"type":"model","shape":"sphere","args":[1.2,40,28],"position":[6.5,6,-6],"count":1800,"stroke":[0.6,0.16],"colors":["#ffe27a","#ffc533","#fff1b0"],"unlit":true,"under":"#f2b62c","spin":12,"start":1.2,"duration":1.5}
+  ]
+}

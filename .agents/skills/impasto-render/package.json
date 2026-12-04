@@ -1,0 +1,17 @@
+{
+  "name": "impasto-render",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render.mjs",
+    "demo": "node scripts/render.mjs examples/brush-title.json -o out/demo.mp4",
+    "demo:frost": "node scripts/render.mjs examples/frosted-glass.json -o out/frost.mp4",
+    "demo:wet": "node scripts/render.mjs examples/wet-paint.json -o out/wet.mp4",
+    "demo:3d": "node scripts/render.mjs examples/painted-3d.json -o out/demo-3d.mp4"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "playwright": "1.63.0"
+  }
+}\n

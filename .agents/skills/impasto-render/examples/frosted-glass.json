@@ -1,0 +1,6 @@
+{
+  "width": 720, "height": 788, "fps": 24, "duration": 6, "seed": 5, "background": "#2a1a12",
+  "frost": {"blur": 30, "amount": 0.34, "tint": "#cce0f2"},
+  "camera": [{"t":0,"zoom":1.1,"y":380},{"t":6,"zoom":1.02,"y":394}],
+  "layers": [{"type":"painted","src":"artwork.png","paint":0.001,"start":-1,"duration":0}]
+}

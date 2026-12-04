@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8"><title>Impasto Player</title>
+<style>body{margin:0;background:#000;display:grid;place-items:center;height:100vh}canvas{max-width:100vw;max-height:100vh}</style>
+<canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/addons/"}}</script>
+<script type="module">
+import { createEngine } from '/src/engine.js';
+const q = new URLSearchParams(location.search);
+try {
+  const url = new URL(q.get('scene') || '/examples/brush-title.json', location.href);
+  const spec = await (await fetch(url)).json();
+  for (const l of spec.layers) for (const k of ['src', 'depth']) if (l[k]) l[k] = new URL(l[k], url).href;
+  const engine = await createEngine(spec, document.getElementById('c'));
+  window.impasto = engine;
+  if (!q.has('headless')) {
+    const t0 = performance.now();
+    (function loop(now) { engine.renderAt(((now - t0) / 1000) % engine.duration); requestAnimationFrame(loop); })(t0);
+  }
+} catch (e) { window.impastoError = String(e.stack || e); console.error(e); }
+</script>

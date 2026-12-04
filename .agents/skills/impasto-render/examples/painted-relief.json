@@ -1,0 +1,6 @@
+{
+  "mode": "3d", "width": 960, "height": 1050, "fps": 24, "duration": 6, "seed": 5, "background": "#2a1a12", "fov": 35,
+  "post": {"grain": 0, "halftone": 0, "boil": 0, "vignette": 0.12},
+  "camera": [{"t":0,"yaw":-8,"pitch":0,"dist":1700},{"t":6,"yaw":8,"pitch":0,"dist":1630}],
+  "layers": [{"type":"relief","src":"artwork.png","relief":140,"paint":3.5,"duration":0}]
+}

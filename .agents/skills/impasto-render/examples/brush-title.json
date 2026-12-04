@@ -1,0 +1,29 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 5,
+  "seed": 11,
+  "background": "#f1d9a6",
+  "camera": [
+    {
+      "t": 0,
+      "zoom": 1.12
+    },
+    {
+      "t": 5,
+      "zoom": 1.0
+    }
+  ],
+  "layers": [
+    {"type": "wash", "rect": [0, 0, 1280, 720], "count": 70, "angle": -32, "width": 150, "length": 600, "start": 0, "duration": 1.6},
+    {"type": "wash", "rect": [0, 0, 500, 260], "count": 14, "angle": -32, "width": 90, "length": 420, "colors": ["#7d1214", "#b3201b", "#1b1110"], "start": 0.5, "duration": 1.0},
+    {"type": "stroke", "points": [[120, 470], [420, 390], [780, 370], [1180, 270]], "width": 250, "color": "#171010", "dry": 0.28, "start": 1.4, "duration": 0.7},
+    {"type": "drybrush", "points": [[170, 545], [600, 455], [1150, 380]], "width": 110, "color": "#f6e3b8", "fragments": 16, "start": 1.9, "duration": 0.8},
+    {"type": "stroke", "points": [[250, 425], [640, 350], [1060, 285]], "width": 38, "color": "#e54825", "dry": 0.35, "start": 2.3, "duration": 0.5},
+    {"type": "ink", "points": [[190, 585], [520, 525], [900, 505], [1110, 445]], "width": 16, "start": 2.6, "duration": 0.5},
+    {"type": "hatch", "rect": [860, 540, 320, 60], "count": 22, "angle": -60, "length": 100, "width": 7, "start": 2.9, "duration": 0.6},
+    {"type": "splatter", "at": [1080, 250], "radius": 200, "count": 130, "size": 13, "start": 2.1, "duration": 0.4},
+    {"type": "splatter", "at": [210, 520], "radius": 150, "count": 70, "color": "#f6e3b8", "start": 2.4, "duration": 0.4}
+  ]
+}

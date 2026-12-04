@@ -1,0 +1,6 @@
+{
+  "width": 960, "height": 1050, "fps": 24, "duration": 6, "seed": 5, "background": "#2a1a12",
+  "post": {"grain": 0, "halftone": 0, "boil": 0, "vignette": 0.12},
+  "camera": [{"t":0,"zoom":1.06},{"t":6,"zoom":1.0}],
+  "layers": [{"type":"painted","src":"artwork.png","paint":4.2,"duration":0}]
+}

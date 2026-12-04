@@ -1,0 +1,5 @@
+{
+  "width": 720, "height": 788, "fps": 24, "duration": 6, "seed": 5, "background": "#140d0a",
+  "wet": {"relief": 9, "drips": 17, "beads": 12, "paint": 2.2, "gloss": 1, "tilt": 17, "keepClear": [0.57, 0.24, 0.2]},
+  "layers": [{"type":"painted","src":"artwork.png"}]
+}
